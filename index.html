@@ -2,6 +2,7 @@
 <html>
 
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elite Perfume Store</title>
 
     <style>
@@ -48,9 +49,10 @@ padding:50px;
 .products{
 display:flex;
 gap:40px;
-overflow-x:auto;   /* يسمح بالتحرك يمين ويسار */
+overflow-x:auto;
 scroll-behavior:smooth;
-width:900px;
+width:100%;
+max-width:900px;
 }
 
 .product{
@@ -127,6 +129,31 @@ transition:opacity 1s ease;
 
 .slide.active{
 opacity:1;
+}
+
+@media (max-width: 768px){
+
+.slider{
+height:250px;
+}
+
+.products-wrapper{
+padding:20px;
+}
+
+.products{
+gap:20px;
+}
+
+.product{
+min-width:200px;
+}
+
+.arrow{
+font-size:20px;
+padding:8px 10px;
+}
+
 }
     </style>
 </head>
