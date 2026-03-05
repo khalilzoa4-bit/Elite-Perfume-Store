@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Elite Perfume Store</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px;
+            background: #ddd;
+        }
+
+.products-wrapper{
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:50px;
+}
+
+.products{
+display:flex;
+gap:40px;
+overflow-x:auto;   /* يسمح بالتحرك يمين ويسار */
+scroll-behavior:smooth;
+width:900px;
+}
+
+.product{
+min-width:250px;
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.products::-webkit-scrollbar{
+display:none;
+}
+
+.arrow{
+position:absolute;
+background:black;
+color:white;
+border:none;
+font-size:28px;
+padding:10px 15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.left{
+left:0;
+}
+
+.right{
+right:0;
+}
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        .hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:80px;
+background:#eaeaea;
+}
+
+.slider{
+width:100%;
+height:500px;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:0;
+transition:opacity 1s ease;
+}
+
+.slide.active{
+opacity:1;
+}
+    </style>
+</head>
+
+
+<body>
+
+    <!-- شعار الموقع -->
+    <header>
+        <h1>Elite Perfume Store</h1>
+
+        <!-- اكتب هنا وصف بسيط للمتجر -->
+        <p>Luxury perfumes for men and women</p>
+    </header>
+
+
+    <!-- قائمة التنقل بين الصفحات -->
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="men.html">Men Perfumes</a>
+
+        <a href="women.html">Women Perfumes</a>
+
+        <a href="bestsellers.html">Best Sellers</a>
+
+        <a href="reviews.html">Reviews</a>
+
+        <a href="contact.html">Contact</a>
+
+        <a href="help.html">Help</a>
+
+    </nav>
+
+
+
+<div class="slider">
+
+<img src="image/men-perfume.png" class="slide active">
+
+<img src="image/women-perfume.png" class="slide">
+
+</div>
+
+
+
+    <!-- قسم المنتجات -->
+<div class="products-wrapper">
+
+<button class="arrow left" onclick="moveLeft()">❮</button>
+
+<div class="products" id="productContainer">
+
+        <!-- المنتج الاول -->
+        <div class="product">
+
+            <img src="image/Sauvage.png" width="150">
+
+            <h3>Dior Sauvage</h3>
+
+            <p>Price: $120</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+
+        <!-- المنتج الثاني -->
+        <div class="product">
+
+            <img src="image/Coco.jpg" width="150">
+
+            <h3>Chanel Coco</h3>
+
+            <p>Price: $135</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+
+        <!-- المنتج الثالث -->
+        <div class="product">
+
+            <img src="image/Creed.jpg" width="150">
+
+            <h3>Creed Aventus</h3>
+
+            <p>Price: $250</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+                <!-- المنتج الرابع -->
+        <div class="product">
+
+            <img src="image/Homme.png" width="150">
+
+            <h3>Dior Homme</h3>
+
+            <p>Price: $250</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+                <!-- المنتج الخامس -->
+        <div class="product">
+
+            <img src="image/No5.png" width="150">
+
+            <h3>Chanel No.5</h3>
+
+            <p>Price: $250</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+                <!-- المنتج السادس -->
+        <div class="product">
+
+            <img src="image/Green Irish Tweed.png" width="150">
+
+            <h3>Creed Green Irish Tweed</h3>
+
+            <p>Price: $250</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+         <!-- المنتج السابع -->
+        <div class="product">
+
+            <img src="image/Black Orchid.png" width="150">
+
+            <h3>Tom Ford Black Orchid</h3>
+
+            <p>Price: $120</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+
+        <!-- المنتج الثامن -->
+        <div class="product">
+
+            <img src="image/Nuit.png" width="150">
+
+            <h3>YSL La Nuit de L’Homme</h3>
+
+            <p>Price: $135</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+
+        <!-- المنتج التاسع -->
+        <div class="product">
+
+            <img src="image/Acqua di Gio.png" width="150">
+
+            <h3>Armani Acqua di Gio</h3>
+
+            <p>Price: $250</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+
+</div>
+
+<button class="arrow right" onclick="moveRight()">❯</button>
+
+</div>
+
+
+
+    <!-- الفوتر -->
+    <footer>
+
+        <!-- ضع هنا روابط السوشيال ميديا -->
+        <p>Follow us on social media</p>
+
+        <p>Instagram | Twitter | TikTok</p>
+
+    </footer>
+
+<script>
+
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function changeSlide(){
+
+slides[index].classList.remove("active");
+
+index++;
+
+if(index >= slides.length){
+index = 0;
+}
+
+slides[index].classList.add("active");
+
+}
+
+setInterval(changeSlide, 2000); // ثانيتين
+
+const container = document.getElementById("productContainer");
+
+function moveRight(){
+container.scrollLeft += 300;
+}
+
+function moveLeft(){
+container.scrollLeft -= 300;
+}
+</script>
+</body>
+
+</html>
